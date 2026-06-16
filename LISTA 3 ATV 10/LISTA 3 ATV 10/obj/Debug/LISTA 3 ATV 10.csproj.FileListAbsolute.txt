@@ -1,0 +1,7 @@
+C:\Users\Leticia\source\repos\LISTA 3 ATV 10\LISTA 3 ATV 10\bin\Debug\LISTA 3 ATV 10.exe.config
+C:\Users\Leticia\source\repos\LISTA 3 ATV 10\LISTA 3 ATV 10\bin\Debug\LISTA 3 ATV 10.exe
+C:\Users\Leticia\source\repos\LISTA 3 ATV 10\LISTA 3 ATV 10\bin\Debug\LISTA 3 ATV 10.pdb
+C:\Users\Leticia\source\repos\LISTA 3 ATV 10\LISTA 3 ATV 10\obj\Debug\LISTA 3 ATV 10.csproj.AssemblyReference.cache
+C:\Users\Leticia\source\repos\LISTA 3 ATV 10\LISTA 3 ATV 10\obj\Debug\LISTA 3 ATV 10.csproj.CoreCompileInputs.cache
+C:\Users\Leticia\source\repos\LISTA 3 ATV 10\LISTA 3 ATV 10\obj\Debug\LISTA 3 ATV 10.exe
+C:\Users\Leticia\source\repos\LISTA 3 ATV 10\LISTA 3 ATV 10\obj\Debug\LISTA 3 ATV 10.pdb
